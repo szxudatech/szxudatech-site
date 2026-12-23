@@ -204,12 +204,14 @@ a:hover {
   line-height: 1.15;
   color: var(--text-primary);
   margin-bottom: 14px;
+  text-wrap: balance;
 }
 
 .section-head p {
   font-size: 17px;
   color: var(--text-secondary);
   line-height: 1.55;
+  text-wrap: balance;
 }
 
 /* Hero - Centered, spacious, Apple-like */
@@ -231,10 +233,11 @@ a:hover {
   font-size: clamp(36px, 5vw, 54px);
   font-weight: 600;
   letter-spacing: -0.03em;
-  line-height: 1.12;
+  line-height: 1.15;
   color: var(--text-primary);
-  max-width: 780px;
+  max-width: 840px;
   margin: 0 auto 20px;
+  text-wrap: balance;
 }
 
 .hero-lead {
@@ -243,6 +246,7 @@ a:hover {
   max-width: 640px;
   margin: 0 auto 36px;
   line-height: 1.55;
+  text-wrap: balance;
 }
 
 .hero-actions {
@@ -505,12 +509,16 @@ body.lang-en [data-lang="en"] {
     top: 54px;
     left: 0;
     right: 0;
-    background: rgba(255, 255, 255, 0.98);
+    background: #FFFFFF;
     border-bottom: 1px solid var(--border-subtle);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
     flex-direction: column;
     align-items: flex-start;
     padding: 16px 24px;
     gap: 14px;
+  }
+  .footer-nav {
+    gap: 12px 18px;
   }
   .nav-links.open {
     display: flex;
