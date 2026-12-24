@@ -151,11 +151,54 @@ a:hover {
   appearance: none;
   background: transparent;
   border: none;
-  padding: 4px 8px;
+  padding: 6px;
   color: var(--text-primary);
   cursor: pointer;
-  font-size: 13px;
+  align-items: center;
+  justify-content: center;
+}
+
+.mobile-menu-btn svg {
+  display: block;
+}
+
+.copy-btn {
+  appearance: none;
+  background: var(--bg-light);
+  border: 1px solid var(--border-subtle);
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: 12px;
   font-weight: 500;
+  color: var(--brand-navy);
+  cursor: pointer;
+  margin-left: 8px;
+  vertical-align: middle;
+  transition: background var(--transition), color var(--transition);
+}
+
+.copy-btn:hover {
+  background: #E8EEF5;
+}
+
+.page-cta {
+  padding: 64px 0;
+  text-align: center;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.page-cta h2 {
+  font-size: clamp(22px, 2.8vw, 28px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+}
+
+.page-cta p {
+  font-size: 15px;
+  color: var(--text-secondary);
+  margin-bottom: 24px;
 }
 
 /* Pill Buttons */
