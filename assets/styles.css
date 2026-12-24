@@ -100,9 +100,26 @@ a:hover {
   opacity: 0.82;
 }
 
-.nav-links a:hover {
+.nav-links a:hover,
+.nav-links a.active {
   opacity: 1;
   color: var(--brand-navy);
+  font-weight: 500;
+}
+
+.nav-links a.active {
+  position: relative;
+}
+
+.nav-links a.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -6px;
+  height: 2px;
+  background: var(--brand-orange);
+  border-radius: 2px;
 }
 
 .nav-actions {
@@ -302,13 +319,110 @@ a:hover {
   line-height: 1.6;
 }
 
-.bento-meta {
+.bento-link {
   display: inline-block;
-  font-size: 12px;
+  margin-top: 16px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--brand-navy);
+}
+
+.bento-link::after {
+  content: " ›";
+}
+
+/* Dedicated Page Sub-components */
+.feature-list {
+  list-style: none;
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.feature-list li {
+  padding-left: 14px;
+  position: relative;
+}
+
+.feature-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 9px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--brand-orange);
+}
+
+.solution-row {
+  background: var(--bg-white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 36px;
+  align-items: start;
+}
+
+.solution-row + .solution-row {
+  margin-top: 20px;
+}
+
+.solution-row h3 {
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+}
+
+.solution-row p {
+  font-size: 15.5px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.solution-detail-box {
+  background: var(--bg-light);
+  border-radius: var(--radius-md);
+  padding: 24px 28px;
+}
+
+.solution-detail-box h4 {
+  font-size: 13px;
   font-weight: 600;
   color: var(--brand-navy);
   margin-bottom: 12px;
-  opacity: 0.75;
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.process-step {
+  background: var(--bg-light);
+  border-radius: var(--radius-md);
+  padding: 28px 24px;
+}
+
+.process-step strong {
+  display: block;
+  font-size: 17px;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.process-step p {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.55;
 }
 
 /* Vecovo Showcase - Independent Dark Pro-style Module */
@@ -493,6 +607,8 @@ body.lang-en [data-lang="en"] {
   .vecovo-banner,
   .about-split,
   .contact-list,
+  .solution-row,
+  .process-grid,
   .grid-3,
   .grid-4 {
     grid-template-columns: 1fr;
