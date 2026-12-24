@@ -51,6 +51,13 @@
         setMenuOpen(false);
       }
     });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && navLinks.classList.contains('open')) {
+        setMenuOpen(false);
+        menuBtn.focus();
+      }
+    });
   }
 
   document.querySelectorAll('[data-copy-email]').forEach(function (copyBtn) {
