@@ -309,23 +309,21 @@ button:focus-visible {
 }
 
 .hero h1 {
-  font-size: clamp(36px, 5vw, 54px);
+  font-size: clamp(32px, 4.4vw, 48px);
   font-weight: 600;
   letter-spacing: -0.03em;
-  line-height: 1.15;
+  line-height: 1.18;
   color: var(--text-primary);
   max-width: 840px;
   margin: 0 auto 20px;
-  text-wrap: balance;
 }
 
 .hero-lead {
-  font-size: clamp(17px, 2vw, 20px);
+  font-size: clamp(16px, 1.8vw, 18.5px);
   color: var(--text-secondary);
-  max-width: 640px;
+  max-width: 680px;
   margin: 0 auto 36px;
-  line-height: 1.55;
-  text-wrap: balance;
+  line-height: 1.6;
 }
 
 .hero-actions {
@@ -718,6 +716,9 @@ body.lang-en [data-lang="en"] {
   }
   .vecovo-banner {
     padding: 36px 28px;
+  }
+  .br-desktop {
+    display: none;
   }
 }
 
