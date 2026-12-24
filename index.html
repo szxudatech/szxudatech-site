@@ -19,16 +19,16 @@
 <body>
   <header class="site-header">
     <div class="container nav-bar">
-      <a href="#home" class="brand-logo" aria-label="序达科技 首页">
+      <a href="index.html" class="brand-logo" aria-label="序达科技 首页">
         <img src="assets/logo-horizontal-color.svg" alt="序达科技 Xuda Tech">
       </a>
       <nav class="nav-links" id="navLinks" aria-label="主导航">
-        <a href="#home"><span data-lang="zh">首页</span><span data-lang="en">Home</span></a>
-        <a href="#products"><span data-lang="zh">产品中心</span><span data-lang="en">Products</span></a>
-        <a href="#solutions"><span data-lang="zh">解决方案</span><span data-lang="en">Solutions</span></a>
-        <a href="#services"><span data-lang="zh">专业服务</span><span data-lang="en">Services</span></a>
-        <a href="#about"><span data-lang="zh">关于序达</span><span data-lang="en">About</span></a>
-        <a href="#contact"><span data-lang="zh">联系我们</span><span data-lang="en">Contact</span></a>
+        <a href="index.html" class="active"><span data-lang="zh">首页</span><span data-lang="en">Home</span></a>
+        <a href="products.html"><span data-lang="zh">产品中心</span><span data-lang="en">Products</span></a>
+        <a href="solutions.html"><span data-lang="zh">解决方案</span><span data-lang="en">Solutions</span></a>
+        <a href="services.html"><span data-lang="zh">专业服务</span><span data-lang="en">Services</span></a>
+        <a href="about.html"><span data-lang="zh">关于序达</span><span data-lang="en">About</span></a>
+        <a href="contact.html"><span data-lang="zh">联系我们</span><span data-lang="en">Contact</span></a>
       </nav>
       <div class="nav-actions">
         <button type="button" class="lang-btn" id="langToggle" aria-label="Switch Language">EN / 中文</button>
@@ -38,8 +38,8 @@
   </header>
 
   <main class="lang-fade" id="mainContent">
-    <!-- 1. 首页 -->
-    <section id="home" class="hero">
+    <!-- 品牌理念与主视觉 -->
+    <section class="hero">
       <div class="container">
         <p class="hero-eyebrow">
           <span data-lang="zh">以序立体系，以达成价值。</span>
@@ -54,11 +54,11 @@
           <span data-lang="en">Headquartered in Shenzhen, Xuda Technology builds native software products and delivers private enterprise AI and digital workflow solutions.</span>
         </p>
         <div class="hero-actions">
-          <a href="#products" class="btn btn-primary">
-            <span data-lang="zh">了解产品中心</span>
+          <a href="products.html" class="btn btn-primary">
+            <span data-lang="zh">探索产品中心</span>
             <span data-lang="en">Explore Products</span>
           </a>
-          <a href="#contact" class="btn btn-link">
+          <a href="contact.html" class="btn btn-link">
             <span data-lang="zh">联系我们</span>
             <span data-lang="en">Contact Us</span>
           </a>
@@ -66,31 +66,71 @@
       </div>
     </section>
 
-    <!-- 2. 产品中心 -->
-    <section id="products" class="section section-light">
+    <!-- 核心业务概览 -->
+    <section class="section section-light">
       <div class="container">
         <div class="section-head">
           <h2>
-            <span data-lang="zh">产品中心</span>
-            <span data-lang="en">Products</span>
+            <span data-lang="zh">核心业务</span>
+            <span data-lang="en">Core Business</span>
           </h2>
           <p>
-            <span data-lang="zh">序达科技持续打磨自研软件矩阵，并以独立产品品牌 Vecovo 面向个人与团队用户提供极简高效的生产力工具。</span>
-            <span data-lang="en">Proprietary software engineered by Xuda Technology, alongside our independent productivity brand Vecovo.</span>
+            <span data-lang="zh">围绕自研产品、企业方案与全周期技术服务三大方向，提供清晰可靠的软件工程交付。</span>
+            <span data-lang="en">Focused on proprietary software, enterprise solutions, and end-to-end engineering services.</span>
           </p>
         </div>
 
+        <div class="grid-3">
+          <article class="bento-card">
+            <h3><span data-lang="zh">产品中心</span><span data-lang="en">Products</span></h3>
+            <p>
+              <span data-lang="zh">以独立产品品牌 Vecovo 为核心，持续打造面向 Apple 生态的原生效率工具与企业级组件。</span>
+              <span data-lang="en">Centered on our independent brand Vecovo, crafting native productivity apps and enterprise utilities.</span>
+            </p>
+            <a href="products.html" class="bento-link"><span data-lang="zh">查看全部产品</span><span data-lang="en">View products</span></a>
+          </article>
+
+          <article class="bento-card">
+            <h3><span data-lang="zh">解决方案</span><span data-lang="en">Solutions</span></h3>
+            <p>
+              <span data-lang="zh">覆盖企业 AI 私有化部署、数据系统贯通与业务流程优化，确保数据不出域、架构稳定可控。</span>
+              <span data-lang="en">Private enterprise AI, system digitization, and workflow automation built for data sovereignty.</span>
+            </p>
+            <a href="solutions.html" class="bento-link"><span data-lang="zh">了解行业方案</span><span data-lang="en">Explore solutions</span></a>
+          </article>
+
+          <article class="bento-card">
+            <h3><span data-lang="zh">专业服务</span><span data-lang="en">Services</span></h3>
+            <p>
+              <span data-lang="zh">提供管理咨询、软件定制开发、GPU 算力硬件选型与生态软件代理采购的全周期支持。</span>
+              <span data-lang="en">Management consulting, custom engineering, hardware sizing, and vetted software distribution.</span>
+            </p>
+            <a href="services.html" class="bento-link"><span data-lang="zh">浏览服务体系</span><span data-lang="en">See services</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 重点产品推荐：Vecovo -->
+    <section class="section section-white">
+      <div class="container">
         <div class="vecovo-banner">
           <div>
             <p class="vecovo-label">
-              <span data-lang="zh">独立产品品牌</span>
-              <span data-lang="en">Independent Product Brand</span>
+              <span data-lang="zh">重点产品 · 独立产品品牌</span>
+              <span data-lang="en">Flagship Product · Independent Brand</span>
             </p>
-            <h3 class="vecovo-title">Vecovo</h3>
+            <h2 class="vecovo-title">Vecovo</h2>
             <p class="vecovo-desc">
               <span data-lang="zh">面向 iOS、iPadOS 与 macOS 原生打造的新一代智能效率工作台。将结构化任务管理、信息沉淀与可控的智能辅助融为一体，坚持本地优先与隐私最小化原则。</span>
               <span data-lang="en">A native productivity workspace for iOS, iPadOS, and macOS—combining structured task flows, knowledge organization, and privacy-first intelligence.</span>
             </p>
+            <div style="margin-top: 24px;">
+              <a href="products.html" class="bento-link" style="color: #2DD4BF; margin-top: 0;">
+                <span data-lang="zh">深入了解 Vecovo</span>
+                <span data-lang="en">Learn more about Vecovo</span>
+              </a>
+            </div>
           </div>
           <div class="vecovo-specs">
             <div class="vecovo-spec-item">
@@ -107,198 +147,26 @@
             </div>
           </div>
         </div>
-
-        <div class="grid-2">
-          <article class="bento-card">
-            <span class="bento-meta"><span data-lang="zh">自研软件</span><span data-lang="en">In-House Software</span></span>
-            <h3>
-              <span data-lang="zh">企业垂直效率套件</span>
-              <span data-lang="en">Enterprise Utility Suite</span>
-            </h3>
-            <p>
-              <span data-lang="zh">针对日常高频办公场景研发的轻量桌面与文档处理工具，减少重复性人工操作，开箱即用。</span>
-              <span data-lang="en">Lightweight desktop and document utilities designed to eliminate repetitive manual work across daily operations.</span>
-            </p>
-          </article>
-
-          <article class="bento-card">
-            <span class="bento-meta"><span data-lang="zh">基础组件</span><span data-lang="en">Infrastructure</span></span>
-            <h3>
-              <span data-lang="zh">私有化智能体中台</span>
-              <span data-lang="en">Private Agent Middleware</span>
-            </h3>
-            <p>
-              <span data-lang="zh">沉淀自企业交付实践的标准化组件，支持多模型统一接入、权限隔离、操作审计与内部系统集成。</span>
-              <span data-lang="en">Standardized middleware supporting unified model routing, access control, audit logs, and enterprise IM integration.</span>
-            </p>
-          </article>
-        </div>
       </div>
     </section>
 
-    <!-- 3. 解决方案 -->
-    <section id="solutions" class="section section-white">
+    <!-- 底部联系引导 -->
+    <section class="section section-light" style="padding: 72px 0; text-align: center;">
       <div class="container">
-        <div class="section-head">
+        <div class="section-head" style="margin-bottom: 28px;">
           <h2>
-            <span data-lang="zh">解决方案</span>
-            <span data-lang="en">Solutions</span>
+            <span data-lang="zh">准备好开启合作了吗？</span>
+            <span data-lang="en">Ready to work together?</span>
           </h2>
           <p>
-            <span data-lang="zh">聚焦真实业务场景，以清晰可控的系统架构帮助企业平稳完成智能化与数字化升级。</span>
-            <span data-lang="en">Pragmatic architectures that bring measurable efficiency and strict data governance to enterprise operations.</span>
+            <span data-lang="zh">无论是产品咨询还是企业级定制与私有化部署，欢迎随时联系我们的团队。</span>
+            <span data-lang="en">Reach out to discuss product inquiries, custom engineering, or private AI deployments.</span>
           </p>
         </div>
-
-        <div class="grid-3">
-          <article class="bento-card">
-            <h3>
-              <span data-lang="zh">企业 AI 私有化</span>
-              <span data-lang="en">Private Enterprise AI</span>
-            </h3>
-            <p>
-              <span data-lang="zh">在内网或专属云环境部署大模型与企业知识库，核心文档与业务数据 100% 不出域，满足合规与安全要求。</span>
-              <span data-lang="en">Deploy LLMs and enterprise knowledge bases inside your own network so sensitive data never leaves your perimeter.</span>
-            </p>
-          </article>
-
-          <article class="bento-card">
-            <h3>
-              <span data-lang="zh">企业数字化</span>
-              <span data-lang="en">Enterprise Digitization</span>
-            </h3>
-            <p>
-              <span data-lang="zh">打通 ERP、CRM 与协同办公系统之间的数据孤岛，构建统一、直观的内部管理平台与数据视图。</span>
-              <span data-lang="en">Connect siloed ERP, CRM, and collaboration tools into unified operational portals and clean data pipelines.</span>
-            </p>
-          </article>
-
-          <article class="bento-card">
-            <h3>
-              <span data-lang="zh">业务流程优化</span>
-              <span data-lang="en">Workflow Optimization</span>
-            </h3>
-            <p>
-              <span data-lang="zh">梳理审批、客服与文档流转环节，以确定性规则与适度自动化精简冗余步骤，缩短交付周期。</span>
-              <span data-lang="en">Streamline approvals, support, and document routing with deterministic rules and targeted automation.</span>
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. 专业服务 -->
-    <section id="services" class="section section-light">
-      <div class="container">
-        <div class="section-head">
-          <h2>
-            <span data-lang="zh">专业服务</span>
-            <span data-lang="en">Professional Services</span>
-          </h2>
-          <p>
-            <span data-lang="zh">从前期规划咨询到软硬件落地交付，提供客观、可靠的专业技术支持。</span>
-            <span data-lang="en">Objective advisory, custom engineering, hardware sizing, and software procurement from end to end.</span>
-          </p>
-        </div>
-
-        <div class="grid-4">
-          <article class="bento-card">
-            <h3><span data-lang="zh">管理咨询</span><span data-lang="en">Consulting</span></h3>
-            <p><span data-lang="zh">协助企业制定数字化路线图、AI 场景投入评估与流程治理规范。</span><span data-lang="en">Digital roadmaps, AI ROI evaluation, and workflow governance.</span></p>
-          </article>
-
-          <article class="bento-card">
-            <h3><span data-lang="zh">软件定制</span><span data-lang="en">Custom Dev</span></h3>
-            <p><span data-lang="zh">提供 Apple 原生应用、Web 业务系统与接口中间件的定制研发及维保。</span><span data-lang="en">Bespoke Apple native apps, web portals, and system integrations.</span></p>
-          </article>
-
-          <article class="bento-card">
-            <h3><span data-lang="zh">硬件选型</span><span data-lang="en">Hardware Sizing</span></h3>
-            <p><span data-lang="zh">面向本地推理与私有云场景，提供高性价比的算力与服务器配置方案。</span><span data-lang="en">Right-sized GPU servers and infrastructure planning for private AI.</span></p>
-          </article>
-
-          <article class="bento-card">
-            <h3><span data-lang="zh">产品代理</span><span data-lang="en">Distribution</span></h3>
-            <p><span data-lang="zh">严选成熟企业软件与云服务，提供正版授权采购、实施与本地支持。</span><span data-lang="en">Authorized licensing, deployment, and local support for vetted tools.</span></p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5. 关于序达 -->
-    <section id="about" class="section section-white">
-      <div class="container">
-        <div class="section-head">
-          <h2>
-            <span data-lang="zh">关于序达</span>
-            <span data-lang="en">About Xuda</span>
-          </h2>
-          <p>
-            <span data-lang="zh">以序立体系，以达成价值。</span>
-            <span data-lang="en">Order Builds Systems. Execution Delivers Value.</span>
-          </p>
-        </div>
-
-        <div class="about-split">
-          <article class="bento-card">
-            <h3><span data-lang="zh">公司介绍与品牌理念</span><span data-lang="en">Company &amp; Philosophy</span></h3>
-            <p>
-              <span data-lang="zh">深圳市序达科技有限公司（Shenzhen Xuda Technology Co., Ltd）位于深圳南山高新科技园。我们相信真正有价值的技术来自清晰的秩序与扎实的工程实现——先理顺体系，再稳步交付。</span>
-              <span data-lang="en">Based in Nanshan Hi-Tech Park, Shenzhen, Shenzhen Xuda Technology Co., Ltd pairs disciplined software engineering with pragmatic enterprise delivery.</span>
-            </p>
-          </article>
-
-          <article class="bento-card">
-            <h3><span data-lang="zh">发展方向</span><span data-lang="en">Direction</span></h3>
-            <p>
-              <span data-lang="zh">坚持“自研产品 + 企业服务”双轮驱动：面向海内外市场持续完善 Vecovo 等原生效率软件，同时深耕企业私有化 AI 与数字化工程实践，严守数据安全与隐私底线。</span>
-              <span data-lang="en">Growing global native products like Vecovo alongside private enterprise AI and digitization services, grounded in strict privacy and maintainability.</span>
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6. 联系我们 -->
-    <section id="contact" class="section section-light">
-      <div class="container">
-        <div class="section-head">
-          <h2>
-            <span data-lang="zh">联系我们</span>
-            <span data-lang="en">Contact Us</span>
-          </h2>
-          <p>
-            <span data-lang="zh">欢迎就商务合作、企业方案或产品技术咨询与我们取得联系。</span>
-            <span data-lang="en">Get in touch for business cooperation, enterprise solutions, or technical support.</span>
-          </p>
-        </div>
-
-        <dl class="contact-list">
-          <div class="contact-item">
-            <dt><span data-lang="zh">商务合作与技术咨询</span><span data-lang="en">Business &amp; Support</span></dt>
-            <dd>
-              <a href="mailto:support@szxudatech.com">support@szxudatech.com</a>
-              <span class="sub"><span data-lang="zh">工作日 24 小时内响应</span><span data-lang="en">Response within 24h on business days</span></span>
-            </dd>
-          </div>
-
-          <div class="contact-item">
-            <dt><span data-lang="zh">企业主体</span><span data-lang="en">Legal Entity</span></dt>
-            <dd>
-              深圳市序达科技有限公司
-              <span class="sub">Shenzhen Xuda Technology Co., Ltd</span>
-            </dd>
-          </div>
-
-          <div class="contact-item">
-            <dt><span data-lang="zh">公司地址</span><span data-lang="en">Address</span></dt>
-            <dd>
-              <span data-lang="zh">深圳市南山区科技南十二路011号方大大厦5楼525</span>
-              <span class="en-addr" data-lang="en">Room 525, 5/F, Fangda Building, No. 011 Keji South 12th Rd, Nanshan, Shenzhen</span>
-              <span class="sub"><span data-lang="zh">邮编：518057</span><span data-lang="en">Postal Code: 518057</span></span>
-            </dd>
-          </div>
-        </dl>
+        <a href="contact.html" class="btn btn-primary">
+          <span data-lang="zh">前往联系我们</span>
+          <span data-lang="en">Contact Us</span>
+        </a>
       </div>
     </section>
   </main>
@@ -311,9 +179,10 @@
           <span>深圳市序达科技有限公司 · Shenzhen Xuda Technology Co., Ltd</span>
         </div>
         <nav class="footer-nav" aria-label="页脚导航">
-          <a href="#products"><span data-lang="zh">产品中心</span><span data-lang="en">Products</span></a>
-          <a href="#solutions"><span data-lang="zh">解决方案</span><span data-lang="en">Solutions</span></a>
-          <a href="#services"><span data-lang="zh">专业服务</span><span data-lang="en">Services</span></a>
+          <a href="products.html"><span data-lang="zh">产品中心</span><span data-lang="en">Products</span></a>
+          <a href="solutions.html"><span data-lang="zh">解决方案</span><span data-lang="en">Solutions</span></a>
+          <a href="services.html"><span data-lang="zh">专业服务</span><span data-lang="en">Services</span></a>
+          <a href="about.html"><span data-lang="zh">关于序达</span><span data-lang="en">About</span></a>
           <a href="support.html"><span data-lang="zh">技术支持</span><span data-lang="en">Support</span></a>
           <a href="privacy.html"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy</span></a>
         </nav>
