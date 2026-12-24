@@ -200,6 +200,206 @@ button:focus-visible {
   border-color: var(--brand-navy);
 }
 
+.copy-feedback {
+  display: inline-block;
+  margin-left: 8px;
+  font-size: 12px;
+  color: var(--brand-navy);
+}
+
+.copy-feedback.error {
+  color: #B91C1C;
+}
+
+/* Audience Split Cards (Homepage) */
+.audience-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.audience-card {
+  background: var(--bg-light);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.audience-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(6, 53, 104, 0.05);
+}
+
+.audience-tag {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--brand-orange);
+  margin-bottom: 10px;
+}
+
+.audience-card h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.audience-card p {
+  font-size: 14.5px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* Solution Matrix (Scenario / Boundary / Outcome) */
+.solution-matrix {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.solution-cell {
+  background: var(--bg-light);
+  border-radius: var(--radius-md);
+  padding: 20px 22px;
+}
+
+.solution-cell h4 {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--brand-navy);
+  margin-bottom: 10px;
+}
+
+/* Lightweight Original Vecovo Wireframe */
+.vecovo-visual {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.vecovo-wireframe {
+  background: var(--vecovo-surface);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+}
+
+.wireframe-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.wireframe-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.wireframe-grid {
+  display: grid;
+  grid-template-columns: 0.35fr 0.65fr;
+  gap: 12px;
+}
+
+.wireframe-block {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.wireframe-line {
+  height: 7px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.wireframe-line.accent {
+  background: rgba(45, 212, 191, 0.45);
+  width: 60%;
+}
+
+/* Privacy TOC & Scope Notice */
+.toc-bar {
+  background: var(--bg-white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 20px 24px;
+  margin-bottom: 20px;
+}
+
+.toc-bar-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--brand-navy);
+  margin-bottom: 10px;
+}
+
+.toc-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  font-size: 14px;
+}
+
+.toc-links a {
+  color: var(--text-secondary);
+}
+
+.toc-links a:hover {
+  color: var(--brand-navy);
+}
+
+.scope-notice {
+  background: var(--bg-white);
+  border-left: 3px solid var(--brand-navy);
+  border-radius: var(--radius-md);
+  padding: 18px 22px;
+  margin-bottom: 20px;
+  font-size: 14.5px;
+  color: var(--text-secondary);
+}
+
+/* Support FAQ Groups */
+.faq-group {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.faq-item {
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.faq-item:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.faq-item h4 {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+
+.faq-item p {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
 .page-cta {
   padding: 64px 0;
   text-align: center;
@@ -674,6 +874,8 @@ body.lang-en [data-lang="en"] {
   .about-split,
   .contact-list,
   .solution-row,
+  .solution-matrix,
+  .audience-grid,
   .process-grid,
   .grid-3,
   .grid-4 {
