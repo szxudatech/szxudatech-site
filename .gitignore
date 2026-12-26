@@ -1,0 +1,35 @@
+# Environment & Secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.crt
+*.cer
+*.mobileprovision
+*credentials*.json
+*secret*
+
+# Dependencies
+node_modules/
+vendor/
+.venv/
+venv/
+__pycache__/
+
+# Build & Dist Artifacts
+dist/
+build/
+out/
+.next/
+.nuxt/
+.output/
+coverage/
+*.log
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
