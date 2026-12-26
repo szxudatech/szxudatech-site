@@ -12,6 +12,9 @@
     document.querySelectorAll('[data-lang="en"]').forEach(function (el) {
       el.setAttribute('aria-hidden', isEn ? 'false' : 'true');
     });
+    document.querySelectorAll('[data-aria-zh][data-aria-en]').forEach(function (el) {
+      el.setAttribute('aria-label', isEn ? el.getAttribute('data-aria-en') : el.getAttribute('data-aria-zh'));
+    });
     if (menuBtn) {
       var isOpen = navLinks && navLinks.classList.contains('open');
       menuBtn.setAttribute('aria-label', isEn ? (isOpen ? 'Close menu' : 'Open menu') : (isOpen ? '关闭菜单' : '打开菜单'));

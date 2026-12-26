@@ -99,6 +99,30 @@ button:focus-visible {
   display: block;
 }
 
+.brand-en {
+  align-items: center;
+  gap: 9px;
+}
+
+.brand-en img {
+  height: 26px;
+  width: auto;
+}
+
+.brand-en-text {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--brand-navy);
+  padding-left: 9px;
+  border-left: 1.5px solid var(--brand-navy);
+  line-height: 1.1;
+}
+
+body.lang-en .brand-en[data-lang="en"] {
+  display: inline-flex;
+}
+
 .nav-links {
   display: flex;
   align-items: center;
@@ -825,6 +849,15 @@ button:focus-visible {
 .footer-brand img {
   height: 22px;
   width: auto;
+}
+
+.footer-brand .brand-en img {
+  height: 20px;
+}
+
+.footer-brand .brand-en-text {
+  font-size: 13px;
+  padding-left: 8px;
 }
 
 .footer-nav {
