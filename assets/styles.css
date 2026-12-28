@@ -99,27 +99,33 @@ button:focus-visible {
   display: block;
 }
 
-.brand-en {
+.brand-en,
+.brand-lockup {
   align-items: center;
-  gap: 9px;
+  gap: 8px;
 }
 
-.brand-en img {
-  height: 26px;
+.brand-en img,
+.brand-lockup img {
+  height: 19px;
   width: auto;
 }
 
-.brand-en-text {
-  font-size: 16px;
-  font-weight: 700;
-  letter-spacing: -0.02em;
+.brand-en-text,
+.brand-text {
+  font-size: 16.5px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
   color: var(--brand-navy);
-  padding-left: 9px;
-  border-left: 1.5px solid var(--brand-navy);
   line-height: 1.1;
 }
 
-body.lang-en .brand-en[data-lang="en"] {
+.brand-lockup .brand-text {
+  letter-spacing: 0.03em;
+}
+
+body.lang-en .brand-en[data-lang="en"],
+body:not(.lang-en) .brand-lockup[data-lang="zh"] {
   display: inline-flex;
 }
 
@@ -851,13 +857,19 @@ body.lang-en .brand-en[data-lang="en"] {
   width: auto;
 }
 
-.footer-brand .brand-en img {
-  height: 20px;
+.footer-brand .brand-en,
+.footer-brand .brand-lockup {
+  gap: 7px;
 }
 
-.footer-brand .brand-en-text {
-  font-size: 13px;
-  padding-left: 8px;
+.footer-brand .brand-en img,
+.footer-brand .brand-lockup img {
+  height: 15px;
+}
+
+.footer-brand .brand-en-text,
+.footer-brand .brand-text {
+  font-size: 13.5px;
 }
 
 .footer-nav {
